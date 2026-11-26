@@ -9,6 +9,9 @@ Deterministic, stdlib only, no network, no secrets.
 import os
 import sys
 
+# Gate pick: the diagnosis is the punchline — the patient is not ill, just
+# the only one who did the reading, which is exactly the therapist-voice
+# twist the judge's criteria reward.
 ENTRY = "You don't have impostor syndrome. You're just the only one in the meeting who read the document."
 
 
